@@ -1,80 +1,44 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&size=28&duration=2800&pause=800&color=00FFF6&center=true&vCenter=true&width=600&lines=Hey+there+👋+I'm+Varunesh;Software+Developer+💻;AI+Enthusiast+🧠;Fullstack+Learner+🚀" alt="Typing SVG" />
-</p>
-<p align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%"></p>
+# Varunesh S
 
-### About Me  
-- Passionate about **building real-world software & AI projects**  
-- Specializing in **AI Agents, Machine Learning, and Fullstack Web Development**  
-- Goal: To become an **AI-powered Systems Engineer / SDE**  
+Software Systems student at PSG College of Technology.
+
+Mostly interested in backend engineering, software architecture, and applied AI. I like understanding how systems work internally, not just getting them to work.
+
+[Portfolio](https://varunesh07.vercel.app/) · [Repositories](https://github.com/Varunesh07?tab=repositories)
 
 ---
 
-### Tech Stack
+### Selected work
 
-#### Languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,typescript&theme=dark" />
-</p>
+| Project | What I built |
+|---|---|
+| [KidSure](https://github.com/Varunesh07/KidSure-Backend) | Pediatric healthcare discovery using geospatial queries, AI-assisted symptom interpretation and role-based authentication. |
+| [MaathirAI](https://github.com/Varunesh07/MaathirAI) | An agentic prescription assistant with OCR, vector retrieval and medication interaction checking. |
+| [SurgeMap](https://github.com/Varunesh07/SurgeMap) | Spatio-temporal taxi demand forecasting using Graph WaveNet and NYC taxi trip data. |
 
-#### Backend & Databases
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,mysql,postgres,prisma,supabase,mongodb&theme=dark" />
-</p>
+### Other things I've built
 
-#### Frontend
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark" />
-</p>
+- [VaravuSelavu](https://github.com/Varunesh07/VaravuSelavu) — Personal finance app with local SQLite storage and an AI assistant.
+- [LeaveFlow](https://github.com/Varunesh07/LeaveFlow) — Hierarchical leave approval system built with NestJS and PostgreSQL.
+- [ESP32 Distance & Direction Estimation](https://github.com/Varunesh07/Distance-and-Direction-estimation-system-using-esp32-and-ESP-IDF) — Wireless device tracking using RSSI and Kalman filtering.
+- [Choose Better](https://github.com/Varunesh07/Choose-Better) — Product comparison through web scraping and optimization algorithms.
+- [All Star Team](https://github.com/Varunesh07/ALL_STAR_TEAM-MIGRATED-TO-REACT-) — IPL statistics dashboard migrated to React.
+- [GridSense](https://github.com/Varunesh07/GridSense) — Big data engineering project.
 
-#### Tools & AI
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,postman,vscode&theme=dark" />
-</p>
+### Tools I work with
 
----
+**Languages** — Python, C++, JavaScript, TypeScript, Java
 
-### GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Varunesh07&show_icons=true&theme=radical&rank_icon=github" height="180" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Varunesh07&theme=radical" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Varunesh07&layout=compact&theme=radical" height="180" />
-</p>
+**Backend** — Node.js, Express, NestJS, FastAPI, Flask
 
+**Frontend** — React, Next.js, React Native
+
+**Data** — PostgreSQL, MongoDB, Redis, SQLite, MySQL
+
+**Development** — Docker, Git, Prisma
 
 ---
 
-### Featured Projects
+Currently looking for software engineering internship opportunities for May–December 2027.
 
-| Project | Tech Stack | Highlights |
-|------------|---------------|---------------|
-| **MaathirAI** | FastAPI, LangChain, Groq AI, RAG, EasyOCR, React, ChromaDB | Autonomous Medical Agent for Indian patients. Features brand-to-generic resolution, Drug-Drug Interaction (DDI) checking, and persistent medical memory. |
-| **LeaveFlow** | NestJS, TypeScript, PostgreSQL, Prisma, JWT, Swagger | Role-based leave request management system with hierarchical approval workflow (Employee → Manager → HR), document uploads, and JWT auth |
-| **AllStarTeam** | Node.js, Express, MySQL, React, HTML/CSS/JS | Sports Team Management System with CRUD operations |
-| **Distance and Direction estimation system** | Python, C, ESP-IDF, HTML/CSS/JS | Finds lost devices direction and distance |
-| **EzyKart** | Python, PyQt5, MySQL, HTML/CSS/JS | E-commerce app to purchase electronic devices |
-| **Choose Better** | Python, Selenium, BeautifulSoup, Requests | A webscraper recommending top products based on rating and price by using DSA |
-
----
-
-### Connect With Me
-<p align="center">
-  <a href="mailto:varunesh2007.tmlzs@gmail.com"><img src="https://img.shields.io/badge/Gmail-FF4C4C?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/Varunesh07/"><img src="https://img.shields.io/badge/LinkedIn-00C2FF?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
-
----
-
-### Profile Summary
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Varunesh07&theme=radical" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Varunesh07&label=Profile%20views&color=ff69b4&style=for-the-badge" alt="Varunesh07" /> 
-</p>
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,11,17,20,30&height=120&section=footer&text=⭐+Thanks+for+visiting+⭐&fontColor=ffffff&fontSize=22&animation=twinkling" />
-</p>
+More about my work at [varunesh07.vercel.app](https://varunesh07.vercel.app/).
