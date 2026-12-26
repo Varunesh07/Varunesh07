@@ -1,0 +1,35 @@
+name: Update Power Core
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: power-core
+  cancel-in-progress: false
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate calendar reactor
+        env:
+          POWER_CORE_TOKEN: ${{ secrets.POWER_CORE_TOKEN }}
+        run: python scripts/generate_power_core.py
+      - name: Validate output
+        run: python scripts/validate_assets.py
+      - name: Commit changed artwork
+        run: |
+          if git diff --quiet -- assets/power-core/power-core.svg; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/power-core/power-core.svg
+          git commit -m "Update Power Core contribution visualization"
+          git push

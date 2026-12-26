@@ -1,44 +1,83 @@
-# Varunesh S
+<p align="center"><img src="assets/hero/infinite-machine.gif" width="100%" alt="Varunesh S — Infinite Machine factory with KidSure, MaathirAI, ForensIQ and SurgeMap processing stations"></p>
 
-Software Systems student at PSG College of Technology.
+<p align="center"><strong>Varunesh S</strong> · Software Systems, PSG College of Technology<br>Backend Engineering · Machine Learning · AI</p>
 
-Mostly interested in backend engineering, software architecture, and applied AI. I like understanding how systems work internally, not just getting them to work.
+<p align="center"><a href="https://varunesh07.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/varunesh07/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://varunesh07.vercel.app/resume">Resume</a> &nbsp;·&nbsp; <a href="mailto:varunesh2007.tmlzs@gmail.com">Email</a></p>
 
-[Portfolio](https://varunesh07.vercel.app/) · [Repositories](https://github.com/Varunesh07?tab=repositories)
+<p align="center"><img src="assets/connectors/pipe-horizontal.svg" width="100%" alt=""></p>
 
----
+<h2>Module 01 · KidSure</h2>
+<table><tr><td width="46%"><img src="assets/modules/kidsure.gif" width="100%" alt="KidSure machine mapping nearby pediatric hospitals"></td><td width="54%">
+<strong>Geospatial Healthcare Engine</strong>
+<p>Location-aware pediatric hospital discovery across Tamil Nadu, combining symptom-to-specialty matching with geographic search.</p>
+<ul><li>MongoDB 2dsphere indexes, district polygons and adaptive-radius queries</li><li>Weighted symptom matching and AI-assisted specialty routing</li><li>JWT sessions, Google OAuth and role-based administration</li></ul>
+<p><sub>React · Node.js · Express · MongoDB · Leaflet</sub></p>
+<a href="https://github.com/Varunesh07/KidSure">Repository</a> · <a href="https://kidsurefrontend.vercel.app/">Live demo</a>
+</td></tr></table>
 
-### Selected work
+<p align="center"><img src="assets/connectors/pipe-elbow.svg" width="100%" alt=""></p>
 
-| Project | What I built |
-|---|---|
-| [KidSure](https://github.com/Varunesh07/KidSure-Backend) | Pediatric healthcare discovery using geospatial queries, AI-assisted symptom interpretation and role-based authentication. |
-| [MaathirAI](https://github.com/Varunesh07/MaathirAI) | An agentic prescription assistant with OCR, vector retrieval and medication interaction checking. |
-| [SurgeMap](https://github.com/Varunesh07/SurgeMap) | Spatio-temporal taxi demand forecasting using Graph WaveNet and NYC taxi trip data. |
+<h2>Module 02 · MaathirAI</h2>
+<table><tr><td width="54%">
+<strong>Prescription Intelligence Engine</strong>
+<p>An agentic RAG assistant that processes prescriptions, identifies medicines and screens for potential interactions.</p>
+<ul><li>Prescription OCR and vectorized medical document retrieval</li><li>Approximately 20,000 Indian brand-to-generic mappings</li><li>Agent-controlled lookup and interaction tools with conversation memory</li></ul>
+<p><sub>Python · FastAPI · LangChain · ChromaDB · React · EasyOCR</sub></p>
+<a href="https://github.com/Varunesh07/MaathirAI">Repository</a>
+</td><td width="46%"><img src="assets/modules/maathirai.gif" width="100%" alt="MaathirAI prescription OCR, identification, storage and interaction pipeline"></td></tr></table>
 
-### Other things I've built
+<p align="center"><img src="assets/connectors/pipe-elbow-reverse.svg" width="100%" alt=""></p>
 
-- [VaravuSelavu](https://github.com/Varunesh07/VaravuSelavu) — Personal finance app with local SQLite storage and an AI assistant.
-- [LeaveFlow](https://github.com/Varunesh07/LeaveFlow) — Hierarchical leave approval system built with NestJS and PostgreSQL.
-- [ESP32 Distance & Direction Estimation](https://github.com/Varunesh07/Distance-and-Direction-estimation-system-using-esp32-and-ESP-IDF) — Wireless device tracking using RSSI and Kalman filtering.
-- [Choose Better](https://github.com/Varunesh07/Choose-Better) — Product comparison through web scraping and optimization algorithms.
-- [All Star Team](https://github.com/Varunesh07/ALL_STAR_TEAM-MIGRATED-TO-REACT-) — IPL statistics dashboard migrated to React.
-- [GridSense](https://github.com/Varunesh07/GridSense) — Big data engineering project.
+<h2>Module 03 · ForensIQ</h2>
+<table><tr><td width="46%"><img src="assets/modules/forensiq.gif" width="100%" alt="ForensIQ financial statement extraction, ratio calculation and review machinery"></td><td width="54%">
+<strong>Financial Anomaly Engine</strong>
+<p>Analyst-assisted screening of Indian corporate financial statements, prioritizing unusual observations for investigation.</p>
+<ul><li>1,082 company-year observations across 335 companies in the extended panel</li><li>Data-quality eligibility gates and explainable statistical ratio screening</li><li>Evidence provenance, available filing links and analyst review workspace</li></ul>
+<p><sub>Python · DuckDB · scikit-learn · FastAPI · React</sub></p>
+<a href="https://github.com/Varunesh07/ForensIQ">Repository</a>
+</td></tr></table>
 
-### Tools I work with
+<p align="center"><img src="assets/connectors/pipe-elbow.svg" width="100%" alt=""></p>
 
-**Languages** — Python, C++, JavaScript, TypeScript, Java
+<h2>Module 04 · SurgeMap</h2>
+<table><tr><td width="54%">
+<strong>Spatio-temporal Prediction Engine</strong>
+<p>Forecasts NYC taxi pickups by zone and evaluates forecast-driven fleet repositioning in a simulator.</p>
+<ul><li>Four months of taxi trips with 258 active geographic zones</li><li>Graph WaveNet with directed flow supports and learned adjacency; GRU baseline retained</li><li>5, 15, 30 and 60-minute prediction horizons</li></ul>
+<p><sub>Python · PyTorch · NumPy · scikit-learn · Streamlit</sub></p>
+<a href="https://github.com/Varunesh07/SurgeMap">Repository</a> · <sub>Collaborative project</sub>
+</td><td width="46%"><img src="assets/modules/surgemap.gif" width="100%" alt="SurgeMap city model linked to four taxi demand forecasting horizons"></td></tr></table>
 
-**Backend** — Node.js, Express, NestJS, FastAPI, Flask
+<p align="center"><img src="assets/connectors/pipe-horizontal.svg" width="100%" alt=""></p>
 
-**Frontend** — React, Next.js, React Native
+<h2>Auxiliary Modules</h2>
+<table>
+<tr>
+<td width="33%" align="center"><img src="assets/auxiliary/varavuselavu.svg" width="100%" alt="Transaction processing unit"><br><strong>VaravuSelavu</strong><br>Offline Android finance tracker with SQLite and optional AI chat.<br><a href="https://github.com/Varunesh07/VaravuSelavu">Repository</a> · <a href="https://github.com/Varunesh07/VaravuSelavu/releases/latest">Release</a></td>
+<td width="33%" align="center"><img src="assets/auxiliary/pootu.svg" width="100%" alt="Mechanical vault"><br><strong>Pootu</strong><br>Encrypted offline password and developer secrets vault.<br><a href="https://github.com/Varunesh07/Pootu">Repository</a> · <a href="https://github.com/Varunesh07/Pootu/releases/latest">Release</a></td>
+<td width="33%" align="center"><img src="assets/auxiliary/gridsense.svg" width="100%" alt="Telemetry monitor"><br><strong>GridSense</strong><br>Smart-meter streaming, energy lakehouse and analytics.<br><a href="https://github.com/Varunesh07/GridSense">Repository</a></td>
+</tr><tr>
+<td align="center"><img src="assets/auxiliary/leaveflow.svg" width="100%" alt="Hierarchical workflow routing unit"><br><strong>LeaveFlow</strong><br>Role-based employee, manager and HR leave approvals.<br><a href="https://github.com/Varunesh07/LeaveFlow">Repository</a></td>
+<td align="center"><img src="assets/auxiliary/choosebetter.svg" width="100%" alt="Product sorting mechanism"><br><strong>ChooseBetter</strong><br>Multi-site product scraping and budget optimization.<br><a href="https://github.com/Varunesh07/Choose-Better">Repository</a></td>
+<td align="center"><img src="assets/auxiliary/esp32.svg" width="100%" alt="Embedded radio scanner"><br><strong>ESP32 Wi-Fi &amp; BLE Scanner</strong><br>Kalman-filtered RSSI distance estimation and local dashboard.<br><a href="https://github.com/Varunesh07/Distance-and-Direction-estimation-system-using-esp32-and-ESP-IDF">Repository</a></td>
+</tr></table>
 
-**Data** — PostgreSQL, MongoDB, Redis, SQLite, MySQL
+<p align="center"><img src="assets/connectors/pipe-horizontal.svg" width="100%" alt=""></p>
 
-**Development** — Docker, Git, Prisma
+<h2>Machine Components</h2>
+<p align="center"><img src="assets/components/technology-panel.svg" width="100%" alt="Six industrial sockets representing languages, backend, frontend, databases, ML and development tools"></p>
 
----
+<table>
+<tr><td><strong>Programming languages</strong></td><td>Python · C · C++ · Java · JavaScript</td></tr>
+<tr><td><strong>Backend engineering</strong></td><td>Node.js · Express · NestJS · FastAPI · Flask</td></tr>
+<tr><td><strong>Frontend development</strong></td><td>React · Next.js · React Native</td></tr>
+<tr><td><strong>Databases &amp; storage</strong></td><td>PostgreSQL · MongoDB · Redis · SQLite · DuckDB · ChromaDB</td></tr>
+<tr><td><strong>Machine learning &amp; AI</strong></td><td>PyTorch · LangChain · NumPy · Pandas · scikit-learn</td></tr>
+<tr><td><strong>Infrastructure &amp; tools</strong></td><td>Docker · Git · GitHub · Prisma</td></tr>
+</table>
 
-Currently looking for software engineering internship opportunities for May–December 2027.
+<p align="center"><img src="assets/connectors/pipe-horizontal.svg" width="100%" alt=""></p>
 
-More about my work at [varunesh07.vercel.app](https://varunesh07.vercel.app/).
+<h2>Power Core</h2>
+<p align="center"><img src="assets/power-core/power-core.svg" width="100%" alt="Power Core reactor representing 52 weeks of GitHub contributions; brighter segments indicate higher weekly activity and smaller indicators represent active days. The display shows the total or pending data status."></p>
+<p align="center"><sub>52 weekly segments, oldest to newest clockwise. Segment brightness reflects contribution volume; seven inner indicators track active days. <a href="https://github.com/Varunesh07">Contribution calendar</a>.</sub></p>

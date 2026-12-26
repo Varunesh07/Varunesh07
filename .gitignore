@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+*.gif
+!assets/**/*.gif
+docs/preview/browser-profile/
+asset-inspection.png
+docs/preview/*-profile*/
+docs/preview/mobile-browser/
+docs/preview/*-review.png
