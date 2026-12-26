@@ -9,7 +9,7 @@ Review README.md and the previews before copying the publishable files into the 
 
 The read token authorizes GitHub GraphQL. The built-in Actions token commits the image. Calendar activity is subject to GitHub counting rules. Private/restricted contributions depend on the viewer's permissions and profile settings. Publishing aggregate private activity can reveal activity patterns. Choose permissions and profile settings accordingly.
 
-The current image is marked PENDING because no calendar token is available locally. Authenticated generation reads the rolling 364-day UTC period ending today. A failed retrieval preserves the previous successful image.
+The Turbine Engine displays the last successfully retrieved contribution snapshot. Authenticated generation reads the rolling 364-day UTC period ending today. A failed retrieval preserves the previous successful image.
 
 Reference: [GitHub GraphQL contribution calendar](https://docs.github.com/en/graphql/reference/users).
 

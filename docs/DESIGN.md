@@ -4,7 +4,7 @@ The supplied factory animation opens the full-width machine. Copper conduits alt
 
 GitHub-compatible HTML tables provide the alternating arrangement. Text wraps and images remain constrained to their cells; GitHub may horizontally scroll tables on narrow displays. The preview uses local GitHub-like styling outside README.md.
 
-The technology panel represents six component categories and a text table lists the skills. The Power Core uses 52 equal angular segments, oldest at twelve o'clock and advancing clockwise. The 90th percentile of positive weekly totals caps log-normalized brightness. Seven small dots per segment indicate active days. The pending core has no simulated activity or total.
+The technology panel represents six component categories and a text table lists the skills. The Turbine Engine uses 52 curved blades, oldest at twelve o'clock and advancing clockwise. The 90th percentile of positive weekly totals caps log-normalized brightness. Seven rim indicators per blade represent active days. The dashboard also reports active weeks, active days and peak weekly contributions. The pending design displays unavailable values until the first successful update.
 
 ## Sources
 
