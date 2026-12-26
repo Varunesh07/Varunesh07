@@ -79,5 +79,5 @@
 <p align="center"><img src="assets/connectors/pipe-horizontal.svg" width="100%" alt=""></p>
 
 <h2>Power Core</h2>
-<p align="center"><img src="assets/power-core/power-core.svg" width="100%" alt="Power Core reactor representing 52 weeks of GitHub contributions; brighter segments indicate higher weekly activity and smaller indicators represent active days. The display shows the total or pending data status."></p>
+<p align="center"><img src="assets/power-core/power-core-live.svg" width="100%" alt="Power Core reactor representing 52 weeks of GitHub contributions; brighter segments indicate higher weekly activity and smaller indicators represent active days. The display shows the total or pending data status."></p>
 <p align="center"><sub>52 weekly segments, oldest to newest clockwise. Segment brightness reflects contribution volume; seven inner indicators track active days. <a href="https://github.com/Varunesh07">Contribution calendar</a>.</sub></p>

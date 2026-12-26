@@ -10,7 +10,7 @@ import tempfile
 import urllib.request
 import xml.etree.ElementTree as ET
 
-OUTPUT = Path(__file__).resolve().parents[1] / "assets/power-core/power-core.svg"
+OUTPUT = Path(__file__).resolve().parents[1] / "assets/power-core/power-core-live.svg"
 QUERY = """query($login:String!, $from:DateTime!, $to:DateTime!) {
  user(login:$login) { contributionsCollection(from:$from,to:$to) {
  contributionCalendar { weeks { contributionDays { date contributionCount } } }
