@@ -47,3 +47,80 @@ for i,(name,sub,symbol) in enumerate(components):
     x=17+i*143
     body+=f'<rect x="{x}" y="14" width="131" height="120" rx="7" fill="#10191d" stroke="#95613f" stroke-width="2"/><circle cx="{x+65}" cy="58" r="28" fill="url(#glass)" stroke="#b77e4c" stroke-width="4"/><g transform="translate({x+65} 58)">{symbol}</g><text x="{x+65}" y="102" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#edbc88">{name}</text><text x="{x+65}" y="119" font-family="sans-serif" font-size="10" text-anchor="middle" fill="#b9c7cb">{sub}</text>'
 write('components/technology-panel.svg',880,148,body)
+
+# Enamel-style product stickers for the shipped applications.
+PRODUCT_DEFS = """<defs>
+<linearGradient id="frame" x1="0" y1="0" x2=".1" y2="1"><stop stop-color="#dcab78"/><stop offset=".16" stop-color="#805539"/><stop offset=".47" stop-color="#241f20"/><stop offset=".8" stop-color="#a9754d"/><stop offset="1" stop-color="#493328"/></linearGradient>
+<radialGradient id="inset"><stop stop-color="#35444b"/><stop offset="1" stop-color="#101619"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffdb93"/><stop offset=".4" stop-color="#c78b46"/><stop offset="1" stop-color="#674026"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#f4e8d2"/><stop offset="1" stop-color="#b7a28b"/></linearGradient>
+<linearGradient id="iron" x1="0" y1="0" x2="1" y2=".9"><stop stop-color="#9aafb4"/><stop offset=".45" stop-color="#485c62"/><stop offset="1" stop-color="#202e34"/></linearGradient>
+<pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 1h5" stroke="#c2cec9" stroke-opacity=".035" stroke-width=".6"/></pattern>
+</defs>"""
+
+product_stickers = {
+    "varavuselavu": (
+        "#e9b66e",
+        """<g transform="translate(0 -1)">
+<rect x="90" y="31" width="180" height="90" rx="11" fill="#131e24" stroke="#a77d50" stroke-width="2"/>
+<rect x="98" y="38" width="164" height="76" rx="6" fill="#22333a" stroke="#4b5f63"/>
+<path d="M186 94v-14h12v14m7 0V67h12v27m7 0V54h12v40m7 0V44h12v50" fill="#5bc5b4" stroke="#9be6d8" stroke-width=".8"/>
+<path d="M178 94h80" stroke="#748e88" stroke-width="1.4"/>
+<circle cx="137" cy="58" r="15" fill="#1a2428" stroke="#a77d50" stroke-width="2"/><circle cx="169" cy="58" r="15" fill="#1a2428" stroke="#a77d50" stroke-width="2"/>
+<ellipse cx="153" cy="77" rx="33" ry="27" fill="url(#paper)" stroke="#ead9bc" stroke-width="1.5"/>
+<ellipse cx="140" cy="75" rx="8" ry="11" transform="rotate(25 140 75)" fill="#283238"/><ellipse cx="166" cy="75" rx="8" ry="11" transform="rotate(-25 166 75)" fill="#283238"/>
+<circle cx="142" cy="72" r="2.5" fill="#e8eeee"/><circle cx="164" cy="72" r="2.5" fill="#e8eeee"/>
+<path d="M149 85q4 4 8 0m-4 1v4" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<circle cx="107" cy="104" r="19" fill="url(#gold)" stroke="#f5cb84" stroke-width="2"/><circle cx="107" cy="104" r="14.5" fill="none" stroke="#835b36" stroke-width="1.2"/><text x="107" y="111" fill="#48311e" font-size="21" font-weight="bold" font-family="Arial,sans-serif" text-anchor="middle">₹</text>
+</g>"""),
+    "pootu": (
+        "#81c9c5",
+        """<g>
+<path d="M115 40h130l13 13v56l-13 13H115l-13-13V53z" fill="url(#iron)" stroke="#ceaa80" stroke-width="2"/>
+<rect x="113" y="50" width="134" height="61" rx="7" fill="#15232b" stroke="#657d82" stroke-width="1.5"/>
+<circle cx="181" cy="80" r="30" fill="#27383e" stroke="url(#gold)" stroke-width="3"/>
+<circle cx="181" cy="80" r="24" fill="#15252a" stroke="#91aba9" stroke-width="1.3"/>
+<path d="M168 79h26v18h-26z" fill="url(#gold)" stroke="#e2b578" stroke-width="1.2"/>
+<path d="M173 79v-7a8 8 0 0 1 16 0v7" fill="none" stroke="#e2b578" stroke-width="4"/>
+<circle cx="181" cy="86" r="2.5" fill="#28292a"/><path d="M181 88v4" stroke="#28292a" stroke-width="2.6"/>
+<path d="M181 51v5m0 48v5m-29-29h5m48 0h5" stroke="#9aecdc" stroke-width="2.3" stroke-linecap="round"/>
+<path d="M119 62h10m-10 8h10m-10 8h10m104-16h10m-10 8h10m-10 8h10" stroke="#699393" stroke-width="1.3"/>
+</g>"""),
+    "pdfkaruvi": (
+        "#e89b82",
+        """<g>
+<path d="M113 31h72l26 23v69h-98z" fill="#5c3d35" stroke="#c18364" stroke-width="2"/><path d="M127 24h72l26 23v69h-98z" fill="#74898b" stroke="#d1b89b" stroke-width="2"/>
+<path d="M143 19h70l23 23v66h-93z" fill="url(#paper)" stroke="#ead9bc" stroke-width="2"/><path d="M213 19v24h23" fill="#ceb18f" stroke="#ac9278" stroke-width="1.5"/>
+<rect x="151" y="53" width="62" height="26" rx="4" fill="#a4503e" stroke="#d17d65"/>
+<text x="182" y="71" fill="#fff0dc" font-family="Arial,sans-serif" font-weight="bold" font-size="16" text-anchor="middle">PDF</text>
+<path d="M153 89h54m-54 7h45" stroke="#7f715e" stroke-width="2" stroke-linecap="round"/>
+<circle cx="226" cy="102" r="23" fill="#263d42" stroke="#d6ae80" stroke-width="2"/>
+<path d="M212 102h27m-7-7 7 7-7 7m-20-13 7-7m-7 7h7m0-7v7" stroke="#83dbcb" stroke-width="2.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>"""),
+    "indiadle": (
+        "#a9c888",
+        """<g>
+<rect x="101" y="28" width="158" height="96" rx="8" fill="#152328" stroke="#b78b61" stroke-width="2"/>
+<rect x="108" y="35" width="144" height="82" rx="4" fill="#202f32" stroke="#698480"/>
+<g stroke="#162427" stroke-width="1.2" stroke-linejoin="round"><path d="M115 44l29-4 15 20-13 20-31-8z" fill="#d8c4a2"/><path d="M144 40l34 4 8 25-27-9z" fill="#b89168"/><path d="M178 44l32-3 10 21-34 7z" fill="#926746"/><path d="M210 41l34 8-1 28-23-15z" fill="#72513a"/><path d="M115 72l31 8 5 28-36 3z" fill="#917456"/><path d="M146 80l13-20 27 9-3 25-32 14z" fill="#bd956b"/><path d="M186 69l34-7-6 30-31 2z" fill="#598a62"/><path d="M220 62l23 15 1 34-30-19z" fill="#ccb18a"/><path d="M151 108l32-14 31-2 30 19z" fill="#a0764c"/></g>
+<path d="M207 41c-10 0-18 8-18 18 0 13 18 25 18 25s18-12 18-25c0-10-8-18-18-18z" fill="url(#gold)" stroke="#f0c894" stroke-width="1.5"/><circle cx="207" cy="59" r="6" fill="#293b35" stroke="#b0d6a0" stroke-width="1.5"/>
+<circle cx="120" cy="41" r="3" fill="#83bd90"/>
+</g>""")
+}
+
+for name, (accent, art) in product_stickers.items():
+    frame = (
+        '<rect x="3" y="3" width="354" height="140" rx="15" fill="url(#frame)" stroke="#e0ab78" stroke-width="1.5"/>'
+        '<rect x="9" y="9" width="342" height="128" rx="11" fill="url(#inset)" stroke="#1b2124" stroke-width="2"/>'
+        '<rect x="10" y="10" width="340" height="126" rx="10" fill="url(#grain)"/>'
+        f'<path d="M32 33V113 M328 33V113" stroke="{accent}" stroke-opacity=".8" stroke-width="3" stroke-linecap="round"/>'
+        f'<path d="M38 34V112 M322 34V112" stroke="{accent}" stroke-opacity=".2" stroke-width="1.5"/>'
+    )
+    for x in (18,342):
+        for y in (18,128):
+            frame += f'<circle cx="{x}" cy="{y}" r="3.7" fill="#172126" stroke="#c79160"/><path d="M{x-1.7} {y}h3.4" stroke="#d9b18a" stroke-width=".8"/>'
+    frame += art
+    (ROOT / "assets" / "shipped" / f"{name}.svg").write_text(
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 146">{PRODUCT_DEFS}{frame}</svg>',
+        encoding="utf-8",
+    )

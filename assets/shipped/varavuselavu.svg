@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 146"><defs>
+<linearGradient id="frame" x1="0" y1="0" x2=".1" y2="1"><stop stop-color="#dcab78"/><stop offset=".16" stop-color="#805539"/><stop offset=".47" stop-color="#241f20"/><stop offset=".8" stop-color="#a9754d"/><stop offset="1" stop-color="#493328"/></linearGradient>
+<radialGradient id="inset"><stop stop-color="#35444b"/><stop offset="1" stop-color="#101619"/></radialGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffdb93"/><stop offset=".4" stop-color="#c78b46"/><stop offset="1" stop-color="#674026"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#f4e8d2"/><stop offset="1" stop-color="#b7a28b"/></linearGradient>
+<linearGradient id="iron" x1="0" y1="0" x2="1" y2=".9"><stop stop-color="#9aafb4"/><stop offset=".45" stop-color="#485c62"/><stop offset="1" stop-color="#202e34"/></linearGradient>
+<pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 1h5" stroke="#c2cec9" stroke-opacity=".035" stroke-width=".6"/></pattern>
+</defs><rect x="3" y="3" width="354" height="140" rx="15" fill="url(#frame)" stroke="#e0ab78" stroke-width="1.5"/><rect x="9" y="9" width="342" height="128" rx="11" fill="url(#inset)" stroke="#1b2124" stroke-width="2"/><rect x="10" y="10" width="340" height="126" rx="10" fill="url(#grain)"/><path d="M32 33V113 M328 33V113" stroke="#e9b66e" stroke-opacity=".8" stroke-width="3" stroke-linecap="round"/><path d="M38 34V112 M322 34V112" stroke="#e9b66e" stroke-opacity=".2" stroke-width="1.5"/><circle cx="18" cy="18" r="3.7" fill="#172126" stroke="#c79160"/><path d="M16.3 18h3.4" stroke="#d9b18a" stroke-width=".8"/><circle cx="18" cy="128" r="3.7" fill="#172126" stroke="#c79160"/><path d="M16.3 128h3.4" stroke="#d9b18a" stroke-width=".8"/><circle cx="342" cy="18" r="3.7" fill="#172126" stroke="#c79160"/><path d="M340.3 18h3.4" stroke="#d9b18a" stroke-width=".8"/><circle cx="342" cy="128" r="3.7" fill="#172126" stroke="#c79160"/><path d="M340.3 128h3.4" stroke="#d9b18a" stroke-width=".8"/><g transform="translate(0 -1)">
+<rect x="90" y="31" width="180" height="90" rx="11" fill="#131e24" stroke="#a77d50" stroke-width="2"/>
+<rect x="98" y="38" width="164" height="76" rx="6" fill="#22333a" stroke="#4b5f63"/>
+<path d="M186 94v-14h12v14m7 0V67h12v27m7 0V54h12v40m7 0V44h12v50" fill="#5bc5b4" stroke="#9be6d8" stroke-width=".8"/>
+<path d="M178 94h80" stroke="#748e88" stroke-width="1.4"/>
+<circle cx="137" cy="58" r="15" fill="#1a2428" stroke="#a77d50" stroke-width="2"/><circle cx="169" cy="58" r="15" fill="#1a2428" stroke="#a77d50" stroke-width="2"/>
+<ellipse cx="153" cy="77" rx="33" ry="27" fill="url(#paper)" stroke="#ead9bc" stroke-width="1.5"/>
+<ellipse cx="140" cy="75" rx="8" ry="11" transform="rotate(25 140 75)" fill="#283238"/><ellipse cx="166" cy="75" rx="8" ry="11" transform="rotate(-25 166 75)" fill="#283238"/>
+<circle cx="142" cy="72" r="2.5" fill="#e8eeee"/><circle cx="164" cy="72" r="2.5" fill="#e8eeee"/>
+<path d="M149 85q4 4 8 0m-4 1v4" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+<circle cx="107" cy="104" r="19" fill="url(#gold)" stroke="#f5cb84" stroke-width="2"/><circle cx="107" cy="104" r="14.5" fill="none" stroke="#835b36" stroke-width="1.2"/><text x="107" y="111" fill="#48311e" font-size="21" font-weight="bold" font-family="Arial,sans-serif" text-anchor="middle">₹</text>
+</g></svg>

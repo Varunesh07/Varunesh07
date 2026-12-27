@@ -50,16 +50,26 @@
 
 <p align="center"><img src="assets/connectors/pipe-horizontal.svg" width="100%" alt=""></p>
 
+<h2>Things I've Shipped</h2>
+<table>
+<tr>
+<td width="50%" align="center"><img src="assets/shipped/varavuselavu.svg" width="100%" alt="Enamel finance sticker with a panda, rupee coin and cashflow graph"><br><strong>VaravuSelavu</strong><br><sub>Android · Personal Finance</sub><br>Offline income and expense tracking with spending insights, SQLite backups and optional AI chat.<br><a href="https://github.com/Varunesh07/VaravuSelavu/releases/latest"><strong>Download APK</strong></a> · <a href="https://github.com/Varunesh07/VaravuSelavu">Repository</a></td>
+<td width="50%" align="center"><img src="assets/shipped/pootu.svg" width="100%" alt="Armored vault sticker with a golden lock"><br><strong>Pootu</strong><br><sub>Windows · Android · Security</sub><br>Local encrypted vault for passwords, API keys and developer secrets, with portable encrypted backups.<br><a href="https://github.com/Varunesh07/Pootu/releases/latest"><strong>Download</strong></a> · <a href="https://github.com/Varunesh07/Pootu">Repository</a></td>
+</tr><tr>
+<td align="center"><img src="assets/shipped/pdfkaruvi.svg" width="100%" alt="Stacked PDF pages with a document conversion mechanism"><br><strong>PDF Karuvi</strong><br><sub>Windows · Android · Productivity</sub><br>Eight offline PDF tools for organizing pages and converting documents to and from images.<br><a href="https://github.com/Varunesh07/PDFKaruvi/releases/latest"><strong>Download</strong></a> · <a href="https://github.com/Varunesh07/PDFKaruvi">Repository</a></td>
+<td align="center"><img src="assets/shipped/indiadle.svg" width="100%" alt="Geography guessing sticker with warm and cool map regions and a location pin"><br><strong>Indiadle</strong><br><sub>Web · Geography Game</sub><br>Guess Indian states, districts and cities using proximity colours in daily challenges or unlimited practice.<br><a href="https://indiadle.vercel.app/"><strong>Play Online</strong></a> · <a href="https://github.com/Varunesh07/Indiadle">Repository</a></td>
+</tr></table>
+
+<p align="center"><img src="assets/connectors/pipe-horizontal.svg" width="100%" alt=""></p>
+
 <h2>Auxiliary Modules</h2>
 <table>
 <tr>
-<td width="33%" align="center"><img src="assets/auxiliary/varavuselavu.svg" width="100%" alt="Transaction processing unit"><br><strong>VaravuSelavu</strong><br>Offline Android finance tracker with SQLite and optional AI chat.<br><a href="https://github.com/Varunesh07/VaravuSelavu">Repository</a> · <a href="https://github.com/Varunesh07/VaravuSelavu/releases/latest">Release</a></td>
-<td width="33%" align="center"><img src="assets/auxiliary/pootu.svg" width="100%" alt="Mechanical vault"><br><strong>Pootu</strong><br>Encrypted offline password and developer secrets vault.<br><a href="https://github.com/Varunesh07/Pootu">Repository</a> · <a href="https://github.com/Varunesh07/Pootu/releases/latest">Release</a></td>
-<td width="33%" align="center"><img src="assets/auxiliary/gridsense.svg" width="100%" alt="Telemetry monitor"><br><strong>GridSense</strong><br>Smart-meter streaming, energy lakehouse and analytics.<br><a href="https://github.com/Varunesh07/GridSense">Repository</a></td>
+<td width="50%" align="center"><img src="assets/auxiliary/gridsense.svg" width="78%" alt="Telemetry monitor"><br><strong>GridSense</strong><br>Smart-meter streaming, energy lakehouse and analytics.<br><a href="https://github.com/Varunesh07/GridSense">Repository</a></td>
+<td width="50%" align="center"><img src="assets/auxiliary/leaveflow.svg" width="78%" alt="Hierarchical workflow routing unit"><br><strong>LeaveFlow</strong><br>Role-based employee, manager and HR leave approvals.<br><a href="https://github.com/Varunesh07/LeaveFlow">Repository</a></td>
 </tr><tr>
-<td align="center"><img src="assets/auxiliary/leaveflow.svg" width="100%" alt="Hierarchical workflow routing unit"><br><strong>LeaveFlow</strong><br>Role-based employee, manager and HR leave approvals.<br><a href="https://github.com/Varunesh07/LeaveFlow">Repository</a></td>
-<td align="center"><img src="assets/auxiliary/choosebetter.svg" width="100%" alt="Product sorting mechanism"><br><strong>ChooseBetter</strong><br>Multi-site product scraping and budget optimization.<br><a href="https://github.com/Varunesh07/Choose-Better">Repository</a></td>
-<td align="center"><img src="assets/auxiliary/esp32.svg" width="100%" alt="Embedded radio scanner"><br><strong>ESP32 Wi-Fi &amp; BLE Scanner</strong><br>Kalman-filtered RSSI distance estimation and local dashboard.<br><a href="https://github.com/Varunesh07/Distance-and-Direction-estimation-system-using-esp32-and-ESP-IDF">Repository</a></td>
+<td align="center"><img src="assets/auxiliary/choosebetter.svg" width="78%" alt="Product sorting mechanism"><br><strong>ChooseBetter</strong><br>Multi-site product scraping and budget optimization.<br><a href="https://github.com/Varunesh07/Choose-Better">Repository</a></td>
+<td align="center"><img src="assets/auxiliary/esp32.svg" width="78%" alt="Embedded radio scanner"><br><strong>ESP32 Wi-Fi &amp; BLE Scanner</strong><br>Kalman-filtered RSSI distance estimation and local dashboard.<br><a href="https://github.com/Varunesh07/Distance-and-Direction-estimation-system-using-esp32-and-ESP-IDF">Repository</a></td>
 </tr></table>
 
 <p align="center"><img src="assets/connectors/pipe-horizontal.svg" width="100%" alt=""></p>
