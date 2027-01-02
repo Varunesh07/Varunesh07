@@ -75,7 +75,7 @@
 <path d="M149.5 64.4h3" stroke="#c99765" stroke-width=".8"/>
 <circle cx="202.13" cy="43.22" r="3.1" fill="#35291f" stroke="#e0ad77" stroke-width=".8"/>
 <path d="M200.63 43.22h3" stroke="#c99765" stroke-width=".8"/>
-<g><title>2026-01-03 – 2026-01-09: 0 contributions, 0 active days</title>
+<g><title>2026-01-04 – 2026-01-10: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade0" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 248.57,69.20 Q 266.07,118.32 288.12,184.19 L 294.20,187.53 Q 278.74,113.75 265.43,69.20 Z" fill="url(#blade0)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 251.16,72.10 Q 267.43,118.42 290.25,181.89" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -87,7 +87,7 @@
 <circle cx="257.0" cy="50.0" r="0.7" fill="#3d484a"/>
 <circle cx="257.0" cy="48.0" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-01-10 – 2026-01-16: 0 contributions, 0 active days</title>
+<g><title>2026-01-11 – 2026-01-17: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade1" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 270.18,69.49 Q 281.63,120.36 295.59,188.40 L 301.22,192.45 Q 294.77,117.35 286.92,71.52 Z" fill="url(#blade1)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 272.41,72.68 Q 282.97,120.62 297.98,186.38" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -99,7 +99,7 @@
 <circle cx="280.87" cy="51.44" r="0.7" fill="#3d484a"/>
 <circle cx="281.11" cy="49.46" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-01-17 – 2026-01-23: 0 contributions, 0 active days</title>
+<g><title>2026-01-18 – 2026-01-24: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade2" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 291.60,72.38 Q 296.84,124.26 302.49,193.49 L 307.59,198.19 Q 310.24,122.85 307.98,76.41 Z" fill="url(#blade2)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 293.43,75.81 Q 298.13,124.68 305.10,191.77" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -111,31 +111,31 @@
 <circle cx="304.38" cy="55.75" r="0.7" fill="#3d484a"/>
 <circle cx="304.86" cy="53.81" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-01-24 – 2026-01-30: 11 contributions, 3 active days</title>
-<defs><linearGradient id="blade3" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(55,106,107)"/><stop offset=".76" stop-color="rgb(133,195,183)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-01-25 – 2026-01-31: 11 contributions, 3 active days</title>
+<defs><linearGradient id="blade3" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(55,103,104)"/><stop offset=".76" stop-color="rgb(129,188,177)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 312.52,77.83 Q 311.47,129.96 308.73,199.37 L 313.23,204.65 Q 324.94,130.18 328.29,83.81 Z" fill="url(#blade3)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 313.92,81.46 Q 312.70,130.54 311.53,197.98" fill="none" stroke="rgb(133,195,183)" stroke-width="1.90" stroke-linecap="round"/>
+<path d="M 313.92,81.46 Q 312.70,130.54 311.53,197.98" fill="none" stroke="rgb(129,188,177)" stroke-width="1.86" stroke-linecap="round"/>
 <circle cx="323.67" cy="72.22" r="0.7" fill="#3d484a"/>
-<circle cx="324.37" cy="70.35" r="0.7" fill="#3d484a"/>
-<circle cx="325.08" cy="68.48" r="1.05" fill="#f6b976"/>
+<circle cx="324.37" cy="70.35" r="1.05" fill="#f6b976"/>
+<circle cx="325.08" cy="68.48" r="0.7" fill="#3d484a"/>
 <circle cx="325.79" cy="66.61" r="0.7" fill="#3d484a"/>
-<circle cx="326.5" cy="64.74" r="0.7" fill="#3d484a"/>
+<circle cx="326.5" cy="64.74" r="1.05" fill="#f6b976"/>
 <circle cx="327.21" cy="62.87" r="1.05" fill="#f6b976"/>
-<circle cx="327.92" cy="61.0" r="1.05" fill="#f6b976"/>
+<circle cx="327.92" cy="61.0" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-01-31 – 2026-02-06: 2 contributions, 1 active days</title>
-<defs><linearGradient id="blade4" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(48,76,78)"/><stop offset=".76" stop-color="rgb(87,123,118)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-02-01 – 2026-02-07: 2 contributions, 1 active days</title>
+<defs><linearGradient id="blade4" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(47,74,76)"/><stop offset=".76" stop-color="rgb(85,120,116)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 332.63,85.76 Q 325.30,137.39 314.22,205.96 L 318.04,211.74 Q 338.64,139.23 347.56,93.60 Z" fill="url(#blade4)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 333.58,89.53 Q 326.45,138.11 317.16,204.91" fill="none" stroke="rgb(87,123,118)" stroke-width="1.51" stroke-linecap="round"/>
+<path d="M 333.58,89.53 Q 326.45,138.11 317.16,204.91" fill="none" stroke="rgb(85,120,116)" stroke-width="1.49" stroke-linecap="round"/>
 <circle cx="344.37" cy="81.53" r="0.7" fill="#3d484a"/>
-<circle cx="345.3" cy="79.76" r="0.7" fill="#3d484a"/>
-<circle cx="346.23" cy="77.99" r="1.05" fill="#f6b976"/>
+<circle cx="345.3" cy="79.76" r="1.05" fill="#f6b976"/>
+<circle cx="346.23" cy="77.99" r="0.7" fill="#3d484a"/>
 <circle cx="347.16" cy="76.22" r="0.7" fill="#3d484a"/>
 <circle cx="348.09" cy="74.45" r="0.7" fill="#3d484a"/>
 <circle cx="349.02" cy="72.68" r="0.7" fill="#3d484a"/>
 <circle cx="349.94" cy="70.91" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-02-07 – 2026-02-13: 0 contributions, 0 active days</title>
+<g><title>2026-02-08 – 2026-02-14: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade5" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 351.63,96.06 Q 338.13,146.42 318.87,213.16 L 321.97,219.37 Q 351.16,149.87 365.51,105.64 Z" fill="url(#blade5)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 352.12,99.92 Q 339.19,147.28 321.92,212.48" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -147,7 +147,7 @@
 <circle cx="369.48" cy="85.05" r="0.7" fill="#3d484a"/>
 <circle cx="370.61" cy="83.4" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-02-14 – 2026-02-20: 0 contributions, 0 active days</title>
+<g><title>2026-02-15 – 2026-02-21: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade6" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 369.26,108.57 Q 349.78,156.94 322.61,220.87 L 324.95,227.41 Q 362.30,161.93 381.88,119.76 Z" fill="url(#blade6)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 369.28,112.47 Q 350.73,157.92 325.73,220.56" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -159,19 +159,19 @@
 <circle cx="388.3" cy="99.79" r="0.7" fill="#3d484a"/>
 <circle cx="389.62" cy="98.3" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-02-21 – 2026-02-27: 1 contributions, 1 active days</title>
-<defs><linearGradient id="blade7" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(45,67,69)"/><stop offset=".76" stop-color="rgb(73,102,100)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-02-22 – 2026-02-28: 1 contributions, 1 active days</title>
+<defs><linearGradient id="blade7" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(45,66,68)"/><stop offset=".76" stop-color="rgb(72,100,98)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 385.24,123.12 Q 360.08,168.79 325.41,228.98 L 326.93,235.75 Q 371.91,175.25 396.43,135.74 Z" fill="url(#blade7)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 384.80,126.99 Q 360.91,169.88 328.53,229.05" fill="none" stroke="rgb(73,102,100)" stroke-width="1.39" stroke-linecap="round"/>
+<path d="M 384.80,126.99 Q 360.91,169.88 328.53,229.05" fill="none" stroke="rgb(72,100,98)" stroke-width="1.38" stroke-linecap="round"/>
 <circle cx="397.72" cy="123.33" r="0.7" fill="#3d484a"/>
 <circle cx="399.22" cy="122.01" r="0.7" fill="#3d484a"/>
 <circle cx="400.71" cy="120.68" r="0.7" fill="#3d484a"/>
-<circle cx="402.21" cy="119.35" r="0.7" fill="#3d484a"/>
-<circle cx="403.71" cy="118.03" r="1.05" fill="#f6b976"/>
+<circle cx="402.21" cy="119.35" r="1.05" fill="#f6b976"/>
+<circle cx="403.71" cy="118.03" r="0.7" fill="#3d484a"/>
 <circle cx="405.21" cy="116.7" r="0.7" fill="#3d484a"/>
 <circle cx="406.7" cy="115.38" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-02-28 – 2026-03-06: 0 contributions, 0 active days</title>
+<g><title>2026-03-01 – 2026-03-07: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade8" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 399.36,139.49 Q 368.88,181.79 327.20,237.36 L 327.90,244.27 Q 379.84,189.63 408.94,153.37 Z" fill="url(#blade8)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 398.45,143.27 Q 369.57,182.97 330.29,237.81" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -183,31 +183,31 @@
 <circle cx="419.95" cy="135.52" r="0.7" fill="#3d484a"/>
 <circle cx="421.6" cy="134.39" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-03-07 – 2026-03-13: 1 contributions, 1 active days</title>
-<defs><linearGradient id="blade9" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(45,67,69)"/><stop offset=".76" stop-color="rgb(73,102,100)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-03-08 – 2026-03-14: 1 contributions, 1 active days</title>
+<defs><linearGradient id="blade9" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(45,66,68)"/><stop offset=".76" stop-color="rgb(72,100,98)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 411.40,157.44 Q 376.04,195.76 327.97,245.90 L 327.83,252.84 Q 385.98,204.86 419.24,172.37 Z" fill="url(#blade9)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 410.04,161.09 Q 376.58,197.01 330.99,246.72" fill="none" stroke="rgb(73,102,100)" stroke-width="1.39" stroke-linecap="round"/>
+<path d="M 410.04,161.09 Q 376.58,197.01 330.99,246.72" fill="none" stroke="rgb(72,100,98)" stroke-width="1.38" stroke-linecap="round"/>
 <circle cx="423.47" cy="160.63" r="0.7" fill="#3d484a"/>
-<circle cx="425.24" cy="159.7" r="0.7" fill="#3d484a"/>
-<circle cx="427.01" cy="158.77" r="1.05" fill="#f6b976"/>
+<circle cx="425.24" cy="159.7" r="1.05" fill="#f6b976"/>
+<circle cx="427.01" cy="158.77" r="0.7" fill="#3d484a"/>
 <circle cx="428.78" cy="157.84" r="0.7" fill="#3d484a"/>
 <circle cx="430.55" cy="156.91" r="0.7" fill="#3d484a"/>
 <circle cx="432.32" cy="155.98" r="0.7" fill="#3d484a"/>
 <circle cx="434.09" cy="155.06" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-03-14 – 2026-03-20: 11 contributions, 4 active days</title>
-<defs><linearGradient id="blade10" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(55,106,107)"/><stop offset=".76" stop-color="rgb(133,195,183)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-03-15 – 2026-03-21: 11 contributions, 4 active days</title>
+<defs><linearGradient id="blade10" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(55,103,104)"/><stop offset=".76" stop-color="rgb(129,188,177)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 421.19,176.71 Q 381.47,210.49 327.70,254.47 L 326.74,261.34 Q 390.24,220.72 427.17,192.48 Z" fill="url(#blade10)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 419.40,180.17 Q 381.86,211.80 330.60,255.65" fill="none" stroke="rgb(133,195,183)" stroke-width="1.90" stroke-linecap="round"/>
-<circle cx="432.78" cy="181.33" r="0.7" fill="#3d484a"/>
+<path d="M 419.40,180.17 Q 381.86,211.80 330.60,255.65" fill="none" stroke="rgb(129,188,177)" stroke-width="1.86" stroke-linecap="round"/>
+<circle cx="432.78" cy="181.33" r="1.05" fill="#f6b976"/>
 <circle cx="434.65" cy="180.63" r="1.05" fill="#f6b976"/>
 <circle cx="436.52" cy="179.92" r="1.05" fill="#f6b976"/>
-<circle cx="438.39" cy="179.21" r="1.05" fill="#f6b976"/>
+<circle cx="438.39" cy="179.21" r="0.7" fill="#3d484a"/>
 <circle cx="440.26" cy="178.5" r="0.7" fill="#3d484a"/>
-<circle cx="442.13" cy="177.79" r="0.7" fill="#3d484a"/>
-<circle cx="444.0" cy="177.08" r="1.05" fill="#f6b976"/>
+<circle cx="442.13" cy="177.79" r="1.05" fill="#f6b976"/>
+<circle cx="444.0" cy="177.08" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-03-21 – 2026-03-27: 0 contributions, 0 active days</title>
+<g><title>2026-03-22 – 2026-03-28: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade11" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 428.59,197.02 Q 385.09,225.77 326.41,262.95 L 324.62,269.65 Q 392.55,236.98 432.62,213.40 Z" fill="url(#blade11)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 426.40,200.24 Q 385.31,227.11 329.15,264.46" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -219,31 +219,31 @@
 <circle cx="449.25" cy="200.62" r="0.7" fill="#3d484a"/>
 <circle cx="451.19" cy="200.14" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-03-28 – 2026-04-03: 22 contributions, 4 active days</title>
-<defs><linearGradient id="blade12" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(59,120,121)"/><stop offset=".76" stop-color="rgb(155,229,213)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-03-29 – 2026-04-04: 26 contributions, 5 active days</title>
+<defs><linearGradient id="blade12" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(59,120,120)"/><stop offset=".76" stop-color="rgb(155,228,212)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 433.48,218.08 Q 386.83,241.37 324.10,271.21 L 321.52,277.64 Q 392.89,253.40 435.51,234.82 Z" fill="url(#blade12)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 430.92,221.00 Q 386.89,242.73 326.64,273.04" fill="none" stroke="rgb(155,229,213)" stroke-width="2.08" stroke-linecap="round"/>
-<circle cx="443.63" cy="225.34" r="0.7" fill="#3d484a"/>
-<circle cx="445.61" cy="225.1" r="1.05" fill="#f6b976"/>
+<path d="M 430.92,221.00 Q 386.89,242.73 326.64,273.04" fill="none" stroke="rgb(155,228,212)" stroke-width="2.08" stroke-linecap="round"/>
+<circle cx="443.63" cy="225.34" r="1.05" fill="#f6b976"/>
+<circle cx="445.61" cy="225.1" r="0.7" fill="#3d484a"/>
 <circle cx="447.6" cy="224.86" r="0.7" fill="#3d484a"/>
-<circle cx="449.59" cy="224.62" r="0.7" fill="#3d484a"/>
+<circle cx="449.59" cy="224.62" r="1.05" fill="#f6b976"/>
 <circle cx="451.57" cy="224.37" r="1.05" fill="#f6b976"/>
 <circle cx="453.56" cy="224.13" r="1.05" fill="#f6b976"/>
 <circle cx="455.54" cy="223.89" r="1.05" fill="#f6b976"/>
 </g>
-<g><title>2026-04-04 – 2026-04-10: 7 contributions, 2 active days</title>
-<defs><linearGradient id="blade13" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(53,97,98)"/><stop offset=".76" stop-color="rgb(120,174,164)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-04-05 – 2026-04-11: 3 contributions, 1 active days</title>
+<defs><linearGradient id="blade13" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(49,80,82)"/><stop offset=".76" stop-color="rgb(94,134,128)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 435.80,239.57 Q 386.68,257.07 320.81,279.12 L 317.47,285.20 Q 391.25,269.74 435.80,256.43 Z" fill="url(#blade13)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 432.90,242.16 Q 386.58,258.43 323.11,281.25" fill="none" stroke="rgb(120,174,164)" stroke-width="1.78" stroke-linecap="round"/>
-<circle cx="445.0" cy="248.0" r="1.05" fill="#f6b976"/>
-<circle cx="447.0" cy="248.0" r="0.7" fill="#3d484a"/>
-<circle cx="449.0" cy="248.0" r="1.05" fill="#f6b976"/>
+<path d="M 432.90,242.16 Q 386.58,258.43 323.11,281.25" fill="none" stroke="rgb(94,134,128)" stroke-width="1.57" stroke-linecap="round"/>
+<circle cx="445.0" cy="248.0" r="0.7" fill="#3d484a"/>
+<circle cx="447.0" cy="248.0" r="1.05" fill="#f6b976"/>
+<circle cx="449.0" cy="248.0" r="0.7" fill="#3d484a"/>
 <circle cx="451.0" cy="248.0" r="0.7" fill="#3d484a"/>
 <circle cx="453.0" cy="248.0" r="0.7" fill="#3d484a"/>
 <circle cx="455.0" cy="248.0" r="0.7" fill="#3d484a"/>
 <circle cx="457.0" cy="248.0" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-04-11 – 2026-04-17: 0 contributions, 0 active days</title>
+<g><title>2026-04-12 – 2026-04-18: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade14" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 435.51,261.18 Q 384.64,272.63 316.60,286.59 L 312.55,292.22 Q 387.65,285.77 433.48,277.92 Z" fill="url(#blade14)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 432.32,263.41 Q 384.38,273.97 318.62,288.98" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -255,7 +255,7 @@
 <circle cx="453.56" cy="271.87" r="0.7" fill="#3d484a"/>
 <circle cx="455.54" cy="272.11" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-04-18 – 2026-04-24: 0 contributions, 0 active days</title>
+<g><title>2026-04-19 – 2026-04-25: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade15" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 432.62,282.60 Q 380.74,287.84 311.51,293.49 L 306.81,298.59 Q 382.15,301.24 428.59,298.98 Z" fill="url(#blade15)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 429.19,284.43 Q 380.32,289.13 313.23,296.10" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -267,7 +267,7 @@
 <circle cx="449.25" cy="295.38" r="0.7" fill="#3d484a"/>
 <circle cx="451.19" cy="295.86" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-04-25 – 2026-05-01: 0 contributions, 0 active days</title>
+<g><title>2026-04-26 – 2026-05-02: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade16" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 427.17,303.52 Q 375.04,302.47 305.63,299.73 L 300.35,304.23 Q 374.82,315.94 421.19,319.29 Z" fill="url(#blade16)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 423.54,304.92 Q 374.46,303.70 307.02,302.53" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -279,7 +279,7 @@
 <circle cx="442.13" cy="318.21" r="0.7" fill="#3d484a"/>
 <circle cx="444.0" cy="318.92" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-05-02 – 2026-05-08: 0 contributions, 0 active days</title>
+<g><title>2026-05-03 – 2026-05-09: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade17" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 419.24,323.63 Q 367.61,316.30 299.04,305.22 L 293.26,309.04 Q 365.77,329.64 411.40,338.56 Z" fill="url(#blade17)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 415.47,324.58 Q 366.89,317.45 300.09,308.16" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -291,19 +291,19 @@
 <circle cx="432.32" cy="340.02" r="0.7" fill="#3d484a"/>
 <circle cx="434.09" cy="340.94" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-05-09 – 2026-05-15: 17 contributions, 3 active days</title>
-<defs><linearGradient id="blade18" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(58,115,115)"/><stop offset=".76" stop-color="rgb(147,216,202)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-05-10 – 2026-05-16: 17 contributions, 3 active days</title>
+<defs><linearGradient id="blade18" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(57,111,112)"/><stop offset=".76" stop-color="rgb(142,208,194)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 408.94,342.63 Q 358.58,329.13 291.84,309.87 L 285.63,312.97 Q 355.13,342.16 399.36,356.51 Z" fill="url(#blade18)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 405.08,343.12 Q 357.72,330.19 292.52,312.92" fill="none" stroke="rgb(147,216,202)" stroke-width="2.01" stroke-linecap="round"/>
-<circle cx="411.72" cy="354.8" r="0.7" fill="#3d484a"/>
-<circle cx="413.37" cy="355.93" r="1.05" fill="#f6b976"/>
+<path d="M 405.08,343.12 Q 357.72,330.19 292.52,312.92" fill="none" stroke="rgb(142,208,194)" stroke-width="1.97" stroke-linecap="round"/>
+<circle cx="411.72" cy="354.8" r="1.05" fill="#f6b976"/>
+<circle cx="413.37" cy="355.93" r="0.7" fill="#3d484a"/>
 <circle cx="415.01" cy="357.07" r="0.7" fill="#3d484a"/>
 <circle cx="416.66" cy="358.2" r="0.7" fill="#3d484a"/>
-<circle cx="418.3" cy="359.34" r="0.7" fill="#3d484a"/>
+<circle cx="418.3" cy="359.34" r="1.05" fill="#f6b976"/>
 <circle cx="419.95" cy="360.48" r="1.05" fill="#f6b976"/>
-<circle cx="421.6" cy="361.61" r="1.05" fill="#f6b976"/>
+<circle cx="421.6" cy="361.61" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-05-16 – 2026-05-22: 0 contributions, 0 active days</title>
+<g><title>2026-05-17 – 2026-05-23: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade19" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 396.43,360.26 Q 348.06,340.78 284.13,313.61 L 277.59,315.95 Q 343.07,353.30 385.24,372.88 Z" fill="url(#blade19)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 392.53,360.28 Q 347.08,341.73 284.44,316.73" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -315,19 +315,19 @@
 <circle cx="405.21" cy="379.3" r="0.7" fill="#3d484a"/>
 <circle cx="406.7" cy="380.62" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-05-23 – 2026-05-29: 1 contributions, 1 active days</title>
-<defs><linearGradient id="blade20" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(45,67,69)"/><stop offset=".76" stop-color="rgb(73,102,100)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-05-24 – 2026-05-30: 1 contributions, 1 active days</title>
+<defs><linearGradient id="blade20" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(45,66,68)"/><stop offset=".76" stop-color="rgb(72,100,98)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 381.88,376.24 Q 336.21,351.08 276.02,316.41 L 269.25,317.93 Q 329.75,362.91 369.26,387.43 Z" fill="url(#blade20)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 378.01,375.80 Q 335.12,351.91 275.95,319.53" fill="none" stroke="rgb(73,102,100)" stroke-width="1.39" stroke-linecap="round"/>
-<circle cx="381.67" cy="388.72" r="0.7" fill="#3d484a"/>
-<circle cx="382.99" cy="390.22" r="1.05" fill="#f6b976"/>
+<path d="M 378.01,375.80 Q 335.12,351.91 275.95,319.53" fill="none" stroke="rgb(72,100,98)" stroke-width="1.38" stroke-linecap="round"/>
+<circle cx="381.67" cy="388.72" r="1.05" fill="#f6b976"/>
+<circle cx="382.99" cy="390.22" r="0.7" fill="#3d484a"/>
 <circle cx="384.32" cy="391.71" r="0.7" fill="#3d484a"/>
 <circle cx="385.65" cy="393.21" r="0.7" fill="#3d484a"/>
 <circle cx="386.97" cy="394.71" r="0.7" fill="#3d484a"/>
 <circle cx="388.3" cy="396.21" r="0.7" fill="#3d484a"/>
 <circle cx="389.62" cy="397.7" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-05-30 – 2026-06-05: 0 contributions, 0 active days</title>
+<g><title>2026-05-31 – 2026-06-06: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade21" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 365.51,390.36 Q 323.21,359.88 267.64,318.20 L 260.73,318.90 Q 315.37,370.84 351.63,399.94 Z" fill="url(#blade21)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 361.73,389.45 Q 322.03,360.57 267.19,321.29" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -339,7 +339,7 @@
 <circle cx="369.48" cy="410.95" r="0.7" fill="#3d484a"/>
 <circle cx="370.61" cy="412.6" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-06-06 – 2026-06-12: 0 contributions, 0 active days</title>
+<g><title>2026-06-07 – 2026-06-13: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade22" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 347.56,402.40 Q 309.24,367.04 259.10,318.97 L 252.16,318.83 Q 300.14,376.98 332.63,410.24 Z" fill="url(#blade22)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 343.91,401.04 Q 307.99,367.58 258.28,321.99" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -351,7 +351,7 @@
 <circle cx="349.02" cy="423.32" r="0.7" fill="#3d484a"/>
 <circle cx="349.94" cy="425.09" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-06-13 – 2026-06-19: 0 contributions, 0 active days</title>
+<g><title>2026-06-14 – 2026-06-20: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade23" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 328.29,412.19 Q 294.51,372.47 250.53,318.70 L 243.66,317.74 Q 284.28,381.24 312.52,418.17 Z" fill="url(#blade23)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 324.83,410.40 Q 293.20,372.86 249.35,321.60" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -363,7 +363,7 @@
 <circle cx="327.21" cy="433.13" r="0.7" fill="#3d484a"/>
 <circle cx="327.92" cy="435.0" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-06-20 – 2026-06-26: 0 contributions, 0 active days</title>
+<g><title>2026-06-21 – 2026-06-27: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade24" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 307.98,419.59 Q 279.23,376.09 242.05,317.41 L 235.35,315.62 Q 268.02,383.55 291.60,423.62 Z" fill="url(#blade24)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 304.76,417.40 Q 277.89,376.31 240.54,320.15" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -375,7 +375,7 @@
 <circle cx="304.38" cy="440.25" r="0.7" fill="#3d484a"/>
 <circle cx="304.86" cy="442.19" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-06-27 – 2026-07-03: 0 contributions, 0 active days</title>
+<g><title>2026-06-28 – 2026-07-04: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade25" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 286.92,424.48 Q 263.63,377.83 233.79,315.10 L 227.36,312.52 Q 251.60,383.89 270.18,426.51 Z" fill="url(#blade25)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 284.00,421.92 Q 262.27,377.89 231.96,317.64" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -387,7 +387,7 @@
 <circle cx="280.87" cy="444.56" r="0.7" fill="#3d484a"/>
 <circle cx="281.11" cy="446.54" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-07-04 – 2026-07-10: 0 contributions, 0 active days</title>
+<g><title>2026-07-05 – 2026-07-11: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade26" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 265.43,426.80 Q 247.93,377.68 225.88,311.81 L 219.80,308.47 Q 235.26,382.25 248.57,426.80 Z" fill="url(#blade26)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 262.84,423.90 Q 246.57,377.58 223.75,314.11" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -399,7 +399,7 @@
 <circle cx="257.0" cy="446.0" r="0.7" fill="#3d484a"/>
 <circle cx="257.0" cy="448.0" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-07-11 – 2026-07-17: 0 contributions, 0 active days</title>
+<g><title>2026-07-12 – 2026-07-18: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade27" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 243.82,426.51 Q 232.37,375.64 218.41,307.60 L 212.78,303.55 Q 219.23,378.65 227.08,424.48 Z" fill="url(#blade27)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 241.59,423.32 Q 231.03,375.38 216.02,309.62" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -411,7 +411,7 @@
 <circle cx="233.13" cy="444.56" r="0.7" fill="#3d484a"/>
 <circle cx="232.89" cy="446.54" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-07-18 – 2026-07-24: 0 contributions, 0 active days</title>
+<g><title>2026-07-19 – 2026-07-25: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade28" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 222.40,423.62 Q 217.16,371.74 211.51,302.51 L 206.41,297.81 Q 203.76,373.15 206.02,419.59 Z" fill="url(#blade28)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 220.57,420.19 Q 215.87,371.32 208.90,304.23" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -423,7 +423,7 @@
 <circle cx="209.62" cy="440.25" r="0.7" fill="#3d484a"/>
 <circle cx="209.14" cy="442.19" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-07-25 – 2026-07-31: 0 contributions, 0 active days</title>
+<g><title>2026-07-26 – 2026-08-01: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade29" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 201.48,418.17 Q 202.53,366.04 205.27,296.63 L 200.77,291.35 Q 189.06,365.82 185.71,412.19 Z" fill="url(#blade29)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 200.08,414.54 Q 201.30,365.46 202.47,298.02" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -435,7 +435,7 @@
 <circle cx="186.79" cy="433.13" r="0.7" fill="#3d484a"/>
 <circle cx="186.08" cy="435.0" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-08-01 – 2026-08-07: 0 contributions, 0 active days</title>
+<g><title>2026-08-02 – 2026-08-08: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade30" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 181.37,410.24 Q 188.70,358.61 199.78,290.04 L 195.96,284.26 Q 175.36,356.77 166.44,402.40 Z" fill="url(#blade30)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 180.42,406.47 Q 187.55,357.89 196.84,291.09" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -447,7 +447,7 @@
 <circle cx="164.98" cy="423.32" r="0.7" fill="#3d484a"/>
 <circle cx="164.06" cy="425.09" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-08-08 – 2026-08-14: 0 contributions, 0 active days</title>
+<g><title>2026-08-09 – 2026-08-15: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade31" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 162.37,399.94 Q 175.87,349.58 195.13,282.84 L 192.03,276.63 Q 162.84,346.13 148.49,390.36 Z" fill="url(#blade31)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 161.88,396.08 Q 174.81,348.72 192.08,283.52" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -459,7 +459,7 @@
 <circle cx="144.52" cy="410.95" r="0.7" fill="#3d484a"/>
 <circle cx="143.39" cy="412.6" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-08-15 – 2026-08-21: 0 contributions, 0 active days</title>
+<g><title>2026-08-16 – 2026-08-22: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade32" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 144.74,387.43 Q 164.22,339.06 191.39,275.13 L 189.05,268.59 Q 151.70,334.07 132.12,376.24 Z" fill="url(#blade32)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 144.72,383.53 Q 163.27,338.08 188.27,275.44" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -471,31 +471,31 @@
 <circle cx="125.7" cy="396.21" r="0.7" fill="#3d484a"/>
 <circle cx="124.38" cy="397.7" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-08-22 – 2026-08-28: 1 contributions, 1 active days</title>
-<defs><linearGradient id="blade33" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(45,67,69)"/><stop offset=".76" stop-color="rgb(73,102,100)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-08-23 – 2026-08-29: 1 contributions, 1 active days</title>
+<defs><linearGradient id="blade33" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(45,66,68)"/><stop offset=".76" stop-color="rgb(72,100,98)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 128.76,372.88 Q 153.92,327.21 188.59,267.02 L 187.07,260.25 Q 142.09,320.75 117.57,360.26 Z" fill="url(#blade33)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 129.20,369.01 Q 153.09,326.12 185.47,266.95" fill="none" stroke="rgb(73,102,100)" stroke-width="1.39" stroke-linecap="round"/>
+<path d="M 129.20,369.01 Q 153.09,326.12 185.47,266.95" fill="none" stroke="rgb(72,100,98)" stroke-width="1.38" stroke-linecap="round"/>
 <circle cx="116.28" cy="372.67" r="0.7" fill="#3d484a"/>
 <circle cx="114.78" cy="373.99" r="0.7" fill="#3d484a"/>
 <circle cx="113.29" cy="375.32" r="0.7" fill="#3d484a"/>
 <circle cx="111.79" cy="376.65" r="0.7" fill="#3d484a"/>
-<circle cx="110.29" cy="377.97" r="0.7" fill="#3d484a"/>
-<circle cx="108.79" cy="379.3" r="1.05" fill="#f6b976"/>
+<circle cx="110.29" cy="377.97" r="1.05" fill="#f6b976"/>
+<circle cx="108.79" cy="379.3" r="0.7" fill="#3d484a"/>
 <circle cx="107.3" cy="380.62" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-08-29 – 2026-09-04: 1 contributions, 1 active days</title>
-<defs><linearGradient id="blade34" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(45,67,69)"/><stop offset=".76" stop-color="rgb(73,102,100)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-08-30 – 2026-09-05: 1 contributions, 1 active days</title>
+<defs><linearGradient id="blade34" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(45,66,68)"/><stop offset=".76" stop-color="rgb(72,100,98)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 114.64,356.51 Q 145.12,314.21 186.80,258.64 L 186.10,251.73 Q 134.16,306.37 105.06,342.63 Z" fill="url(#blade34)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 115.55,352.73 Q 144.43,313.03 183.71,258.19" fill="none" stroke="rgb(73,102,100)" stroke-width="1.39" stroke-linecap="round"/>
-<circle cx="102.28" cy="354.8" r="0.7" fill="#3d484a"/>
-<circle cx="100.63" cy="355.93" r="1.05" fill="#f6b976"/>
+<path d="M 115.55,352.73 Q 144.43,313.03 183.71,258.19" fill="none" stroke="rgb(72,100,98)" stroke-width="1.38" stroke-linecap="round"/>
+<circle cx="102.28" cy="354.8" r="1.05" fill="#f6b976"/>
+<circle cx="100.63" cy="355.93" r="0.7" fill="#3d484a"/>
 <circle cx="98.99" cy="357.07" r="0.7" fill="#3d484a"/>
 <circle cx="97.34" cy="358.2" r="0.7" fill="#3d484a"/>
 <circle cx="95.7" cy="359.34" r="0.7" fill="#3d484a"/>
 <circle cx="94.05" cy="360.48" r="0.7" fill="#3d484a"/>
 <circle cx="92.4" cy="361.61" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-09-05 – 2026-09-11: 0 contributions, 0 active days</title>
+<g><title>2026-09-06 – 2026-09-12: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade35" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 102.60,338.56 Q 137.96,300.24 186.03,250.10 L 186.17,243.16 Q 128.02,291.14 94.76,323.63 Z" fill="url(#blade35)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 103.96,334.91 Q 137.42,298.99 183.01,249.28" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -507,79 +507,79 @@
 <circle cx="81.68" cy="340.02" r="0.7" fill="#3d484a"/>
 <circle cx="79.91" cy="340.94" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-09-12 – 2026-09-18: 11 contributions, 3 active days</title>
-<defs><linearGradient id="blade36" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(55,106,107)"/><stop offset=".76" stop-color="rgb(133,195,183)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-09-13 – 2026-09-19: 12 contributions, 4 active days</title>
+<defs><linearGradient id="blade36" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(55,105,106)"/><stop offset=".76" stop-color="rgb(131,192,180)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 92.81,319.29 Q 132.53,285.51 186.30,241.53 L 187.26,234.66 Q 123.76,275.28 86.83,303.52 Z" fill="url(#blade36)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 94.60,315.83 Q 132.14,284.20 183.40,240.35" fill="none" stroke="rgb(133,195,183)" stroke-width="1.90" stroke-linecap="round"/>
+<path d="M 94.60,315.83 Q 132.14,284.20 183.40,240.35" fill="none" stroke="rgb(131,192,180)" stroke-width="1.88" stroke-linecap="round"/>
 <circle cx="81.22" cy="314.67" r="0.7" fill="#3d484a"/>
-<circle cx="79.35" cy="315.37" r="0.7" fill="#3d484a"/>
-<circle cx="77.48" cy="316.08" r="1.05" fill="#f6b976"/>
-<circle cx="75.61" cy="316.79" r="0.7" fill="#3d484a"/>
+<circle cx="79.35" cy="315.37" r="1.05" fill="#f6b976"/>
+<circle cx="77.48" cy="316.08" r="0.7" fill="#3d484a"/>
+<circle cx="75.61" cy="316.79" r="1.05" fill="#f6b976"/>
 <circle cx="73.74" cy="317.5" r="1.05" fill="#f6b976"/>
-<circle cx="71.87" cy="318.21" r="1.05" fill="#f6b976"/>
-<circle cx="70.0" cy="318.92" r="0.7" fill="#3d484a"/>
+<circle cx="71.87" cy="318.21" r="0.7" fill="#3d484a"/>
+<circle cx="70.0" cy="318.92" r="1.05" fill="#f6b976"/>
 </g>
-<g><title>2026-09-19 – 2026-09-25: 15 contributions, 5 active days</title>
-<defs><linearGradient id="blade37" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(57,112,113)"/><stop offset=".76" stop-color="rgb(143,210,196)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-09-20 – 2026-09-26: 14 contributions, 4 active days</title>
+<defs><linearGradient id="blade37" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(56,108,108)"/><stop offset=".76" stop-color="rgb(136,199,186)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 85.41,298.98 Q 128.91,270.23 187.59,233.05 L 189.38,226.35 Q 121.45,259.02 81.38,282.60 Z" fill="url(#blade37)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 87.60,295.76 Q 128.69,268.89 184.85,231.54" fill="none" stroke="rgb(143,210,196)" stroke-width="1.98" stroke-linecap="round"/>
-<circle cx="74.46" cy="292.99" r="1.05" fill="#f6b976"/>
-<circle cx="72.52" cy="293.47" r="0.7" fill="#3d484a"/>
+<path d="M 87.60,295.76 Q 128.69,268.89 184.85,231.54" fill="none" stroke="rgb(136,199,186)" stroke-width="1.92" stroke-linecap="round"/>
+<circle cx="74.46" cy="292.99" r="0.7" fill="#3d484a"/>
+<circle cx="72.52" cy="293.47" r="1.05" fill="#f6b976"/>
 <circle cx="70.58" cy="293.95" r="1.05" fill="#f6b976"/>
 <circle cx="68.64" cy="294.43" r="1.05" fill="#f6b976"/>
-<circle cx="66.7" cy="294.91" r="1.05" fill="#f6b976"/>
-<circle cx="64.75" cy="295.38" r="0.7" fill="#3d484a"/>
-<circle cx="62.81" cy="295.86" r="1.05" fill="#f6b976"/>
+<circle cx="66.7" cy="294.91" r="0.7" fill="#3d484a"/>
+<circle cx="64.75" cy="295.38" r="1.05" fill="#f6b976"/>
+<circle cx="62.81" cy="295.86" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-09-26 – 2026-10-02: 2 contributions, 1 active days</title>
-<defs><linearGradient id="blade38" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(48,76,78)"/><stop offset=".76" stop-color="rgb(87,123,118)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-09-27 – 2026-10-03: 22 contributions, 2 active days</title>
+<defs><linearGradient id="blade38" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(58,117,117)"/><stop offset=".76" stop-color="rgb(150,220,205)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 80.52,277.92 Q 127.17,254.63 189.90,224.79 L 192.48,218.36 Q 121.11,242.60 78.49,261.18 Z" fill="url(#blade38)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 83.08,275.00 Q 127.11,253.27 187.36,222.96" fill="none" stroke="rgb(87,123,118)" stroke-width="1.51" stroke-linecap="round"/>
+<path d="M 83.08,275.00 Q 127.11,253.27 187.36,222.96" fill="none" stroke="rgb(150,220,205)" stroke-width="2.03" stroke-linecap="round"/>
 <circle cx="70.37" cy="270.66" r="0.7" fill="#3d484a"/>
 <circle cx="68.39" cy="270.9" r="0.7" fill="#3d484a"/>
 <circle cx="66.4" cy="271.14" r="0.7" fill="#3d484a"/>
 <circle cx="64.41" cy="271.38" r="0.7" fill="#3d484a"/>
 <circle cx="62.43" cy="271.63" r="0.7" fill="#3d484a"/>
-<circle cx="60.44" cy="271.87" r="0.7" fill="#3d484a"/>
+<circle cx="60.44" cy="271.87" r="1.05" fill="#f6b976"/>
 <circle cx="58.46" cy="272.11" r="1.05" fill="#f6b976"/>
 </g>
-<g><title>2026-10-03 – 2026-10-09: 32 contributions, 4 active days</title>
-<defs><linearGradient id="blade39" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(61,128,128)"/><stop offset=".76" stop-color="rgb(168,247,230)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-10-04 – 2026-10-10: 15 contributions, 4 active days</title>
+<defs><linearGradient id="blade39" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(56,109,110)"/><stop offset=".76" stop-color="rgb(138,202,189)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 78.20,256.43 Q 127.32,238.93 193.19,216.88 L 196.53,210.80 Q 122.75,226.26 78.20,239.57 Z" fill="url(#blade39)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 81.10,253.84 Q 127.42,237.57 190.89,214.75" fill="none" stroke="rgb(168,247,230)" stroke-width="2.18" stroke-linecap="round"/>
+<path d="M 81.10,253.84 Q 127.42,237.57 190.89,214.75" fill="none" stroke="rgb(138,202,189)" stroke-width="1.94" stroke-linecap="round"/>
 <circle cx="69.0" cy="248.0" r="1.05" fill="#f6b976"/>
-<circle cx="67.0" cy="248.0" r="1.05" fill="#f6b976"/>
+<circle cx="67.0" cy="248.0" r="0.7" fill="#3d484a"/>
 <circle cx="65.0" cy="248.0" r="0.7" fill="#3d484a"/>
 <circle cx="63.0" cy="248.0" r="0.7" fill="#3d484a"/>
-<circle cx="61.0" cy="248.0" r="0.7" fill="#3d484a"/>
+<circle cx="61.0" cy="248.0" r="1.05" fill="#f6b976"/>
 <circle cx="59.0" cy="248.0" r="1.05" fill="#f6b976"/>
 <circle cx="57.0" cy="248.0" r="1.05" fill="#f6b976"/>
 </g>
-<g><title>2026-10-10 – 2026-10-16: 45 contributions, 6 active days</title>
+<g><title>2026-10-11 – 2026-10-17: 42 contributions, 5 active days</title>
 <defs><linearGradient id="blade40" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(62,130,130)"/><stop offset=".76" stop-color="rgb(170,251,233)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 78.49,234.82 Q 129.36,223.37 197.40,209.41 L 201.45,203.78 Q 126.35,210.23 80.52,218.08 Z" fill="url(#blade40)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 81.68,232.59 Q 129.62,222.03 195.38,207.02" fill="none" stroke="rgb(170,251,233)" stroke-width="2.20" stroke-linecap="round"/>
-<circle cx="70.37" cy="225.34" r="1.05" fill="#f6b976"/>
-<circle cx="68.39" cy="225.1" r="0.7" fill="#3d484a"/>
+<circle cx="70.37" cy="225.34" r="0.7" fill="#3d484a"/>
+<circle cx="68.39" cy="225.1" r="1.05" fill="#f6b976"/>
 <circle cx="66.4" cy="224.86" r="1.05" fill="#f6b976"/>
 <circle cx="64.41" cy="224.62" r="1.05" fill="#f6b976"/>
 <circle cx="62.43" cy="224.37" r="1.05" fill="#f6b976"/>
 <circle cx="60.44" cy="224.13" r="1.05" fill="#f6b976"/>
-<circle cx="58.46" cy="223.89" r="1.05" fill="#f6b976"/>
+<circle cx="58.46" cy="223.89" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-10-17 – 2026-10-23: 3 contributions, 1 active days</title>
-<defs><linearGradient id="blade41" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(49,82,84)"/><stop offset=".76" stop-color="rgb(96,138,132)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-10-18 – 2026-10-24: 3 contributions, 1 active days</title>
+<defs><linearGradient id="blade41" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(49,80,82)"/><stop offset=".76" stop-color="rgb(94,134,128)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 81.38,213.40 Q 133.26,208.16 202.49,202.51 L 207.19,197.41 Q 131.85,194.76 85.41,197.02 Z" fill="url(#blade41)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 84.81,211.57 Q 133.68,206.87 200.77,199.90" fill="none" stroke="rgb(96,138,132)" stroke-width="1.59" stroke-linecap="round"/>
+<path d="M 84.81,211.57 Q 133.68,206.87 200.77,199.90" fill="none" stroke="rgb(94,134,128)" stroke-width="1.57" stroke-linecap="round"/>
 <circle cx="74.46" cy="203.01" r="0.7" fill="#3d484a"/>
 <circle cx="72.52" cy="202.53" r="0.7" fill="#3d484a"/>
 <circle cx="70.58" cy="202.05" r="0.7" fill="#3d484a"/>
 <circle cx="68.64" cy="201.57" r="0.7" fill="#3d484a"/>
 <circle cx="66.7" cy="201.09" r="0.7" fill="#3d484a"/>
-<circle cx="64.75" cy="200.62" r="0.7" fill="#3d484a"/>
-<circle cx="62.81" cy="200.14" r="1.05" fill="#f6b976"/>
+<circle cx="64.75" cy="200.62" r="1.05" fill="#f6b976"/>
+<circle cx="62.81" cy="200.14" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-10-24 – 2026-10-30: 0 contributions, 0 active days</title>
+<g><title>2026-10-25 – 2026-10-31: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade42" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 86.83,192.48 Q 138.96,193.53 208.37,196.27 L 213.65,191.77 Q 139.18,180.06 92.81,176.71 Z" fill="url(#blade42)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 90.46,191.08 Q 139.54,192.30 206.98,193.47" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -591,31 +591,31 @@
 <circle cx="71.87" cy="177.79" r="0.7" fill="#3d484a"/>
 <circle cx="70.0" cy="177.08" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-10-31 – 2026-11-06: 34 contributions, 2 active days</title>
-<defs><linearGradient id="blade43" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(62,130,130)"/><stop offset=".76" stop-color="rgb(170,251,233)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-11-01 – 2026-11-07: 35 contributions, 3 active days</title>
+<defs><linearGradient id="blade43" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(61,126,126)"/><stop offset=".76" stop-color="rgb(164,242,225)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 94.76,172.37 Q 146.39,179.70 214.96,190.78 L 220.74,186.96 Q 148.23,166.36 102.60,157.44 Z" fill="url(#blade43)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 98.53,171.42 Q 147.11,178.55 213.91,187.84" fill="none" stroke="rgb(170,251,233)" stroke-width="2.20" stroke-linecap="round"/>
+<path d="M 98.53,171.42 Q 147.11,178.55 213.91,187.84" fill="none" stroke="rgb(164,242,225)" stroke-width="2.15" stroke-linecap="round"/>
 <circle cx="90.53" cy="160.63" r="0.7" fill="#3d484a"/>
 <circle cx="88.76" cy="159.7" r="0.7" fill="#3d484a"/>
 <circle cx="86.99" cy="158.77" r="0.7" fill="#3d484a"/>
-<circle cx="85.22" cy="157.84" r="0.7" fill="#3d484a"/>
+<circle cx="85.22" cy="157.84" r="1.05" fill="#f6b976"/>
 <circle cx="83.45" cy="156.91" r="1.05" fill="#f6b976"/>
-<circle cx="81.68" cy="155.98" r="1.05" fill="#f6b976"/>
-<circle cx="79.91" cy="155.06" r="0.7" fill="#3d484a"/>
+<circle cx="81.68" cy="155.98" r="0.7" fill="#3d484a"/>
+<circle cx="79.91" cy="155.06" r="1.05" fill="#f6b976"/>
 </g>
-<g><title>2026-11-07 – 2026-11-13: 3 contributions, 2 active days</title>
-<defs><linearGradient id="blade44" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(49,82,84)"/><stop offset=".76" stop-color="rgb(96,138,132)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-11-08 – 2026-11-14: 2 contributions, 1 active days</title>
+<defs><linearGradient id="blade44" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(47,74,76)"/><stop offset=".76" stop-color="rgb(85,120,116)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 105.06,153.37 Q 155.42,166.87 222.16,186.13 L 228.37,183.03 Q 158.87,153.84 114.64,139.49 Z" fill="url(#blade44)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 108.92,152.88 Q 156.28,165.81 221.48,183.08" fill="none" stroke="rgb(96,138,132)" stroke-width="1.59" stroke-linecap="round"/>
-<circle cx="102.28" cy="141.2" r="1.05" fill="#f6b976"/>
-<circle cx="100.63" cy="140.07" r="0.7" fill="#3d484a"/>
-<circle cx="98.99" cy="138.93" r="1.05" fill="#f6b976"/>
+<path d="M 108.92,152.88 Q 156.28,165.81 221.48,183.08" fill="none" stroke="rgb(85,120,116)" stroke-width="1.49" stroke-linecap="round"/>
+<circle cx="102.28" cy="141.2" r="0.7" fill="#3d484a"/>
+<circle cx="100.63" cy="140.07" r="1.05" fill="#f6b976"/>
+<circle cx="98.99" cy="138.93" r="0.7" fill="#3d484a"/>
 <circle cx="97.34" cy="137.8" r="0.7" fill="#3d484a"/>
 <circle cx="95.7" cy="136.66" r="0.7" fill="#3d484a"/>
 <circle cx="94.05" cy="135.52" r="0.7" fill="#3d484a"/>
 <circle cx="92.4" cy="134.39" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-11-14 – 2026-11-20: 0 contributions, 0 active days</title>
+<g><title>2026-11-15 – 2026-11-21: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade45" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 117.57,135.74 Q 165.94,155.22 229.87,182.39 L 236.41,180.05 Q 170.93,142.70 128.76,123.12 Z" fill="url(#blade45)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 121.47,135.72 Q 166.92,154.27 229.56,179.27" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -627,7 +627,7 @@
 <circle cx="108.79" cy="116.7" r="0.7" fill="#3d484a"/>
 <circle cx="107.3" cy="115.38" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-11-21 – 2026-11-27: 0 contributions, 0 active days</title>
+<g><title>2026-11-22 – 2026-11-28: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade46" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 132.12,119.76 Q 177.79,144.92 237.98,179.59 L 244.75,178.07 Q 184.25,133.09 144.74,108.57 Z" fill="url(#blade46)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 135.99,120.20 Q 178.88,144.09 238.05,176.47" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -639,19 +639,19 @@
 <circle cx="125.7" cy="99.79" r="0.7" fill="#3d484a"/>
 <circle cx="124.38" cy="98.3" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-11-28 – 2026-12-04: 1 contributions, 1 active days</title>
-<defs><linearGradient id="blade47" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(45,67,69)"/><stop offset=".76" stop-color="rgb(73,102,100)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-11-29 – 2026-12-05: 1 contributions, 1 active days</title>
+<defs><linearGradient id="blade47" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(45,66,68)"/><stop offset=".76" stop-color="rgb(72,100,98)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 148.49,105.64 Q 190.79,136.12 246.36,177.80 L 253.27,177.10 Q 198.63,125.16 162.37,96.06 Z" fill="url(#blade47)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 152.27,106.55 Q 191.97,135.43 246.81,174.71" fill="none" stroke="rgb(73,102,100)" stroke-width="1.39" stroke-linecap="round"/>
+<path d="M 152.27,106.55 Q 191.97,135.43 246.81,174.71" fill="none" stroke="rgb(72,100,98)" stroke-width="1.38" stroke-linecap="round"/>
 <circle cx="150.2" cy="93.28" r="0.7" fill="#3d484a"/>
 <circle cx="149.07" cy="91.63" r="0.7" fill="#3d484a"/>
 <circle cx="147.93" cy="89.99" r="0.7" fill="#3d484a"/>
 <circle cx="146.8" cy="88.34" r="0.7" fill="#3d484a"/>
-<circle cx="145.66" cy="86.7" r="0.7" fill="#3d484a"/>
-<circle cx="144.52" cy="85.05" r="1.05" fill="#f6b976"/>
+<circle cx="145.66" cy="86.7" r="1.05" fill="#f6b976"/>
+<circle cx="144.52" cy="85.05" r="0.7" fill="#3d484a"/>
 <circle cx="143.39" cy="83.4" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-12-05 – 2026-12-11: 0 contributions, 0 active days</title>
+<g><title>2026-12-06 – 2026-12-12: 0 contributions, 0 active days</title>
 <defs><linearGradient id="blade48" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(42,52,55)"/><stop offset=".76" stop-color="rgb(50,66,68)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 166.44,93.60 Q 204.76,128.96 254.90,177.03 L 261.84,177.17 Q 213.86,119.02 181.37,85.76 Z" fill="url(#blade48)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 170.09,94.96 Q 206.01,128.42 255.72,174.01" fill="none" stroke="rgb(50,66,68)" stroke-width="1.20" stroke-linecap="round"/>
@@ -663,40 +663,40 @@
 <circle cx="164.98" cy="72.68" r="0.7" fill="#3d484a"/>
 <circle cx="164.06" cy="70.91" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-12-12 – 2026-12-18: 21 contributions, 4 active days</title>
-<defs><linearGradient id="blade49" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(59,119,120)"/><stop offset=".76" stop-color="rgb(154,226,211)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-12-13 – 2026-12-19: 21 contributions, 4 active days</title>
+<defs><linearGradient id="blade49" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(58,116,116)"/><stop offset=".76" stop-color="rgb(148,218,203)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 185.71,83.81 Q 219.49,123.53 263.47,177.30 L 270.34,178.26 Q 229.72,114.76 201.48,77.83 Z" fill="url(#blade49)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 189.17,85.60 Q 220.80,123.14 264.65,174.40" fill="none" stroke="rgb(154,226,211)" stroke-width="2.07" stroke-linecap="round"/>
+<path d="M 189.17,85.60 Q 220.80,123.14 264.65,174.40" fill="none" stroke="rgb(148,218,203)" stroke-width="2.02" stroke-linecap="round"/>
 <circle cx="190.33" cy="72.22" r="0.7" fill="#3d484a"/>
 <circle cx="189.63" cy="70.35" r="0.7" fill="#3d484a"/>
-<circle cx="188.92" cy="68.48" r="0.7" fill="#3d484a"/>
+<circle cx="188.92" cy="68.48" r="1.05" fill="#f6b976"/>
 <circle cx="188.21" cy="66.61" r="1.05" fill="#f6b976"/>
 <circle cx="187.5" cy="64.74" r="1.05" fill="#f6b976"/>
 <circle cx="186.79" cy="62.87" r="1.05" fill="#f6b976"/>
-<circle cx="186.08" cy="61.0" r="1.05" fill="#f6b976"/>
+<circle cx="186.08" cy="61.0" r="0.7" fill="#3d484a"/>
 </g>
-<g><title>2026-12-19 – 2026-12-25: 23 contributions, 4 active days</title>
-<defs><linearGradient id="blade50" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(59,121,122)"/><stop offset=".76" stop-color="rgb(157,231,215)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
+<g><title>2026-12-20 – 2026-12-26: 49 contributions, 5 active days</title>
+<defs><linearGradient id="blade50" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(62,130,130)"/><stop offset=".76" stop-color="rgb(170,251,233)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 206.02,76.41 Q 234.77,119.91 271.95,178.59 L 278.65,180.38 Q 245.98,112.45 222.40,72.38 Z" fill="url(#blade50)" stroke="#0a1114" stroke-width=".9"/>
-<path d="M 209.24,78.60 Q 236.11,119.69 273.46,175.85" fill="none" stroke="rgb(157,231,215)" stroke-width="2.09" stroke-linecap="round"/>
-<circle cx="212.01" cy="65.46" r="0.7" fill="#3d484a"/>
-<circle cx="211.53" cy="63.52" r="1.05" fill="#f6b976"/>
-<circle cx="211.05" cy="61.58" r="0.7" fill="#3d484a"/>
-<circle cx="210.57" cy="59.64" r="1.05" fill="#f6b976"/>
-<circle cx="210.09" cy="57.7" r="0.7" fill="#3d484a"/>
+<path d="M 209.24,78.60 Q 236.11,119.69 273.46,175.85" fill="none" stroke="rgb(170,251,233)" stroke-width="2.20" stroke-linecap="round"/>
+<circle cx="212.01" cy="65.46" r="1.05" fill="#f6b976"/>
+<circle cx="211.53" cy="63.52" r="0.7" fill="#3d484a"/>
+<circle cx="211.05" cy="61.58" r="1.05" fill="#f6b976"/>
+<circle cx="210.57" cy="59.64" r="0.7" fill="#3d484a"/>
+<circle cx="210.09" cy="57.7" r="1.05" fill="#f6b976"/>
 <circle cx="209.62" cy="55.75" r="1.05" fill="#f6b976"/>
 <circle cx="209.14" cy="53.81" r="1.05" fill="#f6b976"/>
 </g>
-<g><title>2026-12-26 – 2027-01-01: 72 contributions, 5 active days</title>
+<g><title>2026-12-27 – 2027-01-02: 46 contributions, 4 active days</title>
 <defs><linearGradient id="blade51" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#11191d"/><stop offset=".45" stop-color="rgb(62,130,130)"/><stop offset=".76" stop-color="rgb(170,251,233)"/><stop offset="1" stop-color="#28353a"/></linearGradient></defs>
 <path d="M 227.08,71.52 Q 250.37,118.17 280.21,180.90 L 286.64,183.48 Q 262.40,112.11 243.82,69.49 Z" fill="url(#blade51)" stroke="#0a1114" stroke-width=".9"/>
 <path d="M 230.00,74.08 Q 251.73,118.11 282.04,178.36" fill="none" stroke="rgb(170,251,233)" stroke-width="2.20" stroke-linecap="round"/>
 <circle cx="234.34" cy="61.37" r="1.05" fill="#f6b976"/>
-<circle cx="234.1" cy="59.39" r="1.05" fill="#f6b976"/>
-<circle cx="233.86" cy="57.4" r="0.7" fill="#3d484a"/>
+<circle cx="234.1" cy="59.39" r="0.7" fill="#3d484a"/>
+<circle cx="233.86" cy="57.4" r="1.05" fill="#f6b976"/>
 <circle cx="233.62" cy="55.41" r="1.05" fill="#f6b976"/>
 <circle cx="233.37" cy="53.43" r="1.05" fill="#f6b976"/>
-<circle cx="233.13" cy="51.44" r="1.05" fill="#f6b976"/>
+<circle cx="233.13" cy="51.44" r="0.7" fill="#3d484a"/>
 <circle cx="232.89" cy="49.46" r="0.7" fill="#3d484a"/>
 </g>
 <circle cx="257" cy="248" r="68" fill="url(#edge)" stroke="#181618" stroke-width="3"/>
@@ -725,7 +725,7 @@
 <rect x="529" y="81" width="319" height="153" rx="8" fill="url(#panel)" stroke="#58716c" stroke-width="1.6"/>
 <text x="549" y="105" fill="#b6c6c7" font-size="12" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">TOTAL CONTRIBUTIONS</text>
 <text x="548" y="175" fill="#a8f6e5" font-size="70" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">337</text>
-<text x="550" y="213" fill="#b8cbc6" font-size="13" font-weight="normal" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">2026-01-03  —  2027-01-01</text>
+<text x="550" y="213" fill="#b8cbc6" font-size="13" font-weight="normal" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">2026-01-04  —  2027-01-02</text>
 <rect x="529" y="249" width="319" height="95" rx="6" fill="#151d22" stroke="#493c33"/>
 <text x="582" y="291" fill="#f0bd8a" font-size="28" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">23</text>
 <text x="582" y="318" fill="#adbbbf" font-size="10" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">ACTIVE WEEKS</text>
@@ -733,12 +733,12 @@
 <text x="688" y="291" fill="#f0bd8a" font-size="28" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">60</text>
 <text x="688" y="318" fill="#adbbbf" font-size="10" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">ACTIVE DAYS</text>
 <path d="M741 261v71" stroke="#384247"/>
-<text x="794" y="291" fill="#f0bd8a" font-size="28" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">72</text>
+<text x="794" y="291" fill="#f0bd8a" font-size="28" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">49</text>
 <text x="794" y="318" fill="#adbbbf" font-size="10" font-weight="bold" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">PEAK WEEK</text>
 <text x="530" y="369" fill="#b5c0c4" font-size="11" font-weight="bold" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">WEEKLY CONTRIBUTION VOLUME</text>
 <rect x="530" y="379" width="318" height="12" rx="3" fill="url(#ramp)" stroke="#526164"/>
 <text x="530" y="408" fill="#9eaeb3" font-size="11" font-weight="normal" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">0</text>
-<text x="848" y="408" fill="#9eaeb3" font-size="11" font-weight="normal" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">34+ contributions</text>
+<text x="848" y="408" fill="#9eaeb3" font-size="11" font-weight="normal" text-anchor="end" font-family="Segoe UI, Arial, sans-serif">42+ contributions</text>
 <circle cx="536" cy="429" r="3.5" fill="#f6b976"/>
 <text x="547" y="433" fill="#e2c49e" font-size="12" font-weight="normal" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">Active day indicator</text>
 <text x="530" y="454" fill="#acbabc" font-size="12" font-weight="normal" text-anchor="start" font-family="Segoe UI, Arial, sans-serif">52 blades · oldest to newest clockwise</text>
